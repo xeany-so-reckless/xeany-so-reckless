@@ -20,7 +20,6 @@ jobs:
       - name: Prepare Output
         run: mkdir -p dist
 
-      # Generate Contribution Snake
       - name: Generate Snake
         uses: Platane/snk/svg-only@v3
         with:
@@ -29,9 +28,8 @@ jobs:
             dist/github-contribution-grid-snake.svg
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
 
-      # Generate Isometric 3D Skyline
       - name: Generate 3D Contribution City
-        uses: partialHuman/contribution-city@v1
+        uses: partialHuman/contribution-city@main
         with:
           username: xeany-so-reckless
           token: ${{ secrets.GITHUB_TOKEN }}
@@ -42,7 +40,6 @@ jobs:
           background: transparent-sky
           output: dist/skyline.svg
 
-      # Publish both images to output branch
       - name: Publish Images
         uses: crazy-max/ghaction-github-pages@v4
         with:
