@@ -36,7 +36,7 @@ jobs:
           theme: arctic-glass
           layout: floating-island
           building-style: detailed
-          view-angle: high
+          view-angle: isometric
           background: transparent-sky
           output: dist/skyline.svg
 
