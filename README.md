@@ -24,13 +24,45 @@ I enjoy turning complex problems into simple, maintainable, and efficient soluti
 - Building practical applications and exploring new technologies
 - Always learning, always building.
 
+
 ### `$ tech-stack`
 
-**Languages & Frameworks**
+**Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,laravel,js,go,html,css" />
+  <img src="https://skillicons.dev/icons?i=php,js,ts,go,python,html,css" />
 </p>
+
+**Frontend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,nuxtjs,vite,tailwind,bootstrap,sass" />
+</p>
+
+**Backend Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,fastapi" />
+</p>
+
+**Database & Storage**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase" />
+</p>
+
+**DevOps & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,nginx,apache,postman,vscode" />
+</p>
+
+**Currently Exploring**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=rust,go,aws" />
+</p>
+
 
 **Database & Tools**
 
