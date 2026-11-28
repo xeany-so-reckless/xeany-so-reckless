@@ -85,6 +85,6 @@ I enjoy turning complex problems into simple, maintainable, and efficient soluti
 
 <div align="center">
 
-*"No plan B. I'll make this happen."*
+*"No plan B. I'll make this shit happen."*
 
 </div>
