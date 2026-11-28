@@ -79,13 +79,15 @@ Software Architecture
 
 </div>
 
-### `> contribution-activity`
+
+### `> contribution-skyline`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xeany-so-reckless&bg_color=0d1117&color=8AB4F8&line=8AB4F8&point=ffffff&area=true&hide_border=true" width="100%" alt="GitHub Contribution Activity"/>
+<img src="https://raw.githubusercontent.com/xeany-so-reckless/xeany-so-reckless/output/skyline.svg" width="100%" alt="GitHub Contribution Skyline"/>
 
 </div>
+
 
 ### `> contribution-snake`
 
