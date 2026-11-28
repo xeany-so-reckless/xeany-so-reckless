@@ -70,12 +70,6 @@ I enjoy turning complex problems into simple, maintainable, and efficient soluti
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,docker" />
 </p>
 
-### `$ featured-projects`
-
-| Project | Description |
-|---|---|
-| **Helpdesk Pro** | Helpdesk management system built from scratch. |
-| **Warehouse CPI** | Warehouse and production integration system. |
 
 ### `$ github-stats`
 
