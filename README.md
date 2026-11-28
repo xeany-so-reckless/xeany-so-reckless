@@ -12,6 +12,8 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-xeany--so--reckless-0d1117?style=for-the-badge&logo=github&logoColor=8AB4F8)](https://github.com/xeany-so-reckless)
 
+[![Instagram](https://img.shields.io/badge/Instagram-@a.khotibulumam-0d1117?style=for-the-badge&logo=instagram&logoColor=8AB4F8)](https://www.instagram.com/a.khotibulumam/)
+
 <img src="https://komarev.com/ghpvc/?username=xeany-so-reckless&style=for-the-badge&color=344563&label=PROFILE+VIEWS"/>
 
 </div>
@@ -98,6 +100,7 @@ Software Architecture
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=8AB4F8)](https://github.com/xeany-so-reckless)
+[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=8AB4F8)](https://www.instagram.com/a.khotibulumam/)
 
 <br/>
 
