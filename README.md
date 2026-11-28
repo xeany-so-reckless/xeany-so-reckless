@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# XEANY
+# Ahmad Khotibul Umam (ael)
 ### Software Engineer
 
 Building scalable systems, clean architecture, and meaningful digital experiences.
@@ -15,7 +15,7 @@ Building scalable systems, clean architecture, and meaningful digital experience
 
 ### `$ whoami`
 
-Hi, I'm **Xeany**, a Software Engineer passionate about building software solutions, backend systems, and database-driven applications.
+Hi, I'm **Umam**, a Software Engineer passionate about building software solutions, backend systems, and database-driven applications.
 
 I enjoy turning complex problems into simple, maintainable, and efficient solutions.
 
