@@ -82,11 +82,17 @@ Software Architecture
 
 ### `> contribution-activity`
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=xeany-so-reckless&bg_color=0d1117&color=00FF9C&line=00FF9C&point=ffffff&area=true&hide_border=true" width="100%"/>
+<img
+  src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=xeany-so-reckless&bg_color=0d1117&color=00FF9C&line=00FF9C&point=ffffff&area=true&hide_border=true"
+  width="100%"
+  alt="GitHub Contribution Activity"
+/>
 
 </div>
+
 
 ### `> contribution-snake`
 
