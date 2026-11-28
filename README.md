@@ -1,16 +1,64 @@
-## Hi there 👋
 
-<!--
-**xeany-so-reckless/xeany-so-reckless** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# XEANY
+### Software Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Building scalable systems, clean architecture, and meaningful digital experiences.
+
+[GitHub](https://github.com/xeany-so-reckless) ·
+[Repositories](https://github.com/xeany-so-reckless?tab=repositories)
+
+</div>
+
+---
+
+### `$ whoami`
+
+Hi, I'm **Xeany**, a Software Engineer passionate about building software solutions, backend systems, and database-driven applications.
+
+I enjoy turning complex problems into simple, maintainable, and efficient solutions.
+
+- Focused on Backend Development & System Integration
+- Interested in Software Architecture and Database Management
+- Building practical applications and exploring new technologies
+- Always learning, always building.
+
+### `$ tech-stack`
+
+**Languages & Frameworks**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=php,laravel,js,go,html,css" />
+</p>
+
+**Database & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,docker" />
+</p>
+
+### `$ featured-projects`
+
+| Project | Description |
+|---|---|
+| **Helpdesk Pro** | Helpdesk management system built from scratch. |
+| **Warehouse CPI** | Warehouse and production integration system. |
+
+### `$ github-stats`
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=xeany-so-reckless&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xeany-so-reckless&layout=compact&theme=github_dark&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+*"No plan B. I'll make this happen."*
+
+</div>
