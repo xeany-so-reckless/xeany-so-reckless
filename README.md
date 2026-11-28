@@ -102,7 +102,7 @@ Software Architecture
 
 <br/>
 
-**"No plan B. I'll make this happen."**
+**"No plan B. I'll make this shit happen."**
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:101D18,100:050505&height=2&section=footer" width="100%"/>
 
