@@ -1,90 +1,109 @@
 
 <div align="center">
 
-# Ahmad Khotibul Umam (ael)
-### Software Engineer
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=XEANY;Software+Engineer;Building+Scalable+Systems;Always+Learning.+Always+Building." />
 
-Building scalable systems, clean architecture, and meaningful digital experiences.
+<br/>
 
-[GitHub](https://github.com/xeany-so-reckless) ·
-[Repositories](https://github.com/xeany-so-reckless?tab=repositories)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:101D18,100:050505&height=2&section=header" width="100%"/>
+
+**Software Engineer | Backend Development | System Integration**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-xeany--so--reckless-0d1117?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/xeany-so-reckless)
+
+<img src="https://komarev.com/ghpvc/?username=xeany-so-reckless&style=for-the-badge&color=00FF9C&label=PROFILE+VIEWS"/>
 
 </div>
 
 ---
 
-### `$ whoami`
+### `> whoami`
 
-Hi, I'm **Umam**, a Software Engineer passionate about building software solutions, backend systems, and database-driven applications.
+```bash
+$ whoami
+Xeany - Software Engineer
 
-I enjoy turning complex problems into simple, maintainable, and efficient solutions.
+$ cat about.txt
+Passionate about building software solutions,
+scalable backend systems, and clean architecture.
 
-- Focused on Backend Development & System Integration
-- Interested in Software Architecture and Database Management
-- Building practical applications and exploring new technologies
-- Always learning, always building.
+$ current_focus
+Backend Development
+Database Management
+System Integration
+Software Architecture
+```
 
-
-### `$ tech-stack`
+### `> tech-stack`
 
 **Languages**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=php,js,ts,go,python,html,css" />
+  <img src="https://skillicons.dev/icons?i=php,js,ts,go,python,html,css&theme=dark" />
 </p>
 
 **Frontend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,nuxtjs,vite,tailwind,bootstrap,sass" />
+  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,nuxtjs,vite,tailwind,bootstrap,sass&theme=dark" />
 </p>
 
 **Backend Development**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs,fastapi" />
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,express,nestjs&theme=dark" />
 </p>
 
 **Database & Storage**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase" />
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis,firebase&theme=dark" />
 </p>
 
 **DevOps & Tools**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,nginx,apache,postman,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,nginx,apache,postman,vscode&theme=dark" />
 </p>
 
-**Currently Exploring**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=rust,go,aws" />
-</p>
-
-
-**Database & Tools**
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,docker" />
-</p>
-
-
-### `$ github-stats`
+### `> github-stats`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=xeany-so-reckless&show_icons=true&theme=github_dark&hide_border=true&count_private=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=xeany-so-reckless&show_icons=true&theme=dark&bg_color=0d1117&title_color=00FF9C&icon_color=00FF9C&text_color=c9d1d9&hide_border=true&count_private=true" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xeany-so-reckless&layout=compact&theme=github_dark&hide_border=true" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xeany-so-reckless&layout=compact&theme=dark&bg_color=0d1117&title_color=00FF9C&text_color=c9d1d9&hide_border=true" />
 
 </div>
 
----
+### `> contribution-activity`
 
 <div align="center">
 
-*"No plan B. I'll make this shit happen."*
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=xeany-so-reckless&bg_color=0d1117&color=00FF9C&line=00FF9C&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+### `> contribution-snake`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/xeany-so-reckless/xeany-so-reckless/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+### `> connect`
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=00FF9C)](https://github.com/xeany-so-reckless)
+
+<br/>
+
+**"No plan B. I'll make this happen."**
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050505,50:101D18,100:050505&height=2&section=footer" width="100%"/>
 
 </div>
