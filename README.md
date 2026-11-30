@@ -86,7 +86,7 @@ Software Architecture
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/xeany-so-reckless/xeany-so-reckless/output/skyline.svg?v=3"
+  src="https://raw.githubusercontent.com/xeany-so-reckless/xeany-so-reckless/output/skyline.svg?v=4"
   width="100%"
   alt="3D GitHub Contribution Skyline"
 />
